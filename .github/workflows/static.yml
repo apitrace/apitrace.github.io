@@ -4,11 +4,11 @@ name: Deploy static content to Pages
 on:
   # Runs on pushes targeting the default branch
   push:
-    branches: ["master"]
+    branches: ["main"]
 
   # Allows you to run this workflow manually from the Actions tab, and is
   # dispatched by the downloads job of apitrace/apitrace's build.yml workflow
-  # after every successful build on master, to refresh the download binaries
+  # after every successful build on main, to refresh the download binaries
   workflow_dispatch:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages

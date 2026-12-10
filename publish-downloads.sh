@@ -5,7 +5,7 @@ set -eu -o pipefail
 owner="apitrace"
 repo="apitrace"
 workflow=build
-branch=master
+branch=main
 
 # https://stackoverflow.com/questions/60789862/url-of-the-last-artifact-of-a-github-action-build
 
